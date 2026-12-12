@@ -1,1 +1,8 @@
-.github/workflows/devops.yaml
+name: CI  
+on: [push]
+jobs:
+build:
+runs-on: ubuntu-latest
+steps:
+- name: Say Hello
+run: echo "Hello World!"
